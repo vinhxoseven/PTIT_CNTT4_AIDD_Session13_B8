@@ -1,0 +1,11 @@
+$ npm test
+> test
+> node --test
+
+# tests 28
+# suites 3
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0

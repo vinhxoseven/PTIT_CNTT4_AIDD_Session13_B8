@@ -1,0 +1,5 @@
+Reverse Step 1 (recurring first, roomId=2, start=2027-05-03, weeks=4):
+201 {"ok":true,"createdCount":4,"seriesId":"c090ca33-68ba-4955-8fcb-4ed4019987cb","dates":["2027-05-03","2027-05-10","2027-05-17","2027-05-24"]}
+
+Reverse Step 2 (single after, roomId=2, date=2027-05-10):
+409 {"error":"Phòng đã có người đặt trong giờ này"}

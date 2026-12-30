@@ -1,0 +1,20 @@
+$ npm test
+> test
+> node --test
+
+# Subtest: Booking API
+    ok 1 - creates a single booking and reflects it in bookings and room availability
+    ok 2 - rejects invalid booking payloads with 400
+    ok 3 - rejects overlapping bookings in the same room but allows adjacent slots and other rooms
+    ok 4 - handles weekly recurring bookings and validation
+    not ok 5 - detects conflict on subsequent weeks of a recurring booking and asks before booking remaining weeks
+      error: |-
+        Expected values to be strictly equal:
+        201 !== 409
+      expected: 409
+      actual: 201
+...
+# tests 28
+# suites 3
+# pass 27
+# fail 1
